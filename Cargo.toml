@@ -1,0 +1,12 @@
+[package]
+name = "liftkit"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency CLI toolkit for lifters: body fat, 1RM, TDEE, plate math and a tiny workout log."
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+lto = true
+strip = true
