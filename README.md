@@ -5,6 +5,9 @@
   <img src="https://img.shields.io/badge/tests-22_passing-3DDC84?style=for-the-badge" />
   <img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" />
 </p>
+<p align="center">
+  <a href="https://github.com/Bahut/liftkit/actions/workflows/ci.yml"><img src="https://github.com/Bahut/liftkit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+</p>
 <p align="center">A tiny, <b>zero-dependency</b> command-line toolkit for lifters: body fat, one-rep max, daily calories, plate math, progressive overload and a simple workout log.</p>
 
 I built this while learning Rust, as the command-line sibling of my fitness app [FitApp](https://github.com/Bahut/fitapp). It sticks to the standard library on purpose, so every line shows how Rust itself works.
